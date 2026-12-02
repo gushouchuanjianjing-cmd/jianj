@@ -14,3 +14,4 @@ C 语言练习记录
 - [is_power_of_two.c](is_power_of_two.c)
 - [swap_xor.c](swap_xor.c)
 - [bubble_sort.c](bubble_sort.c)
+- [assert_divide.c].(assert_divide.c)
