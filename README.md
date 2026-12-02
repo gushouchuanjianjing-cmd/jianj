@@ -13,4 +13,4 @@ C 语言练习记录
 - [bit_ops.c](week2/bit_ops.c)
 - [is_power_of_two.c](week2/is_power_of_two.c)
 - [swap_xor.c](week2/swap_xor.c)
-- [bubble_sort.c](week2)
+- [bubble_sort.c](bubble_sort.c)
